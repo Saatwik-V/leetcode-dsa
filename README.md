@@ -30,4 +30,4 @@ gcc -std=gnu11 -o /tmp/run_p2 examples/run_power_of_two.c && /tmp/run_p2
 
 To try another solution, copy [`examples/run_two_sum.c`](examples/run_two_sum.c), change the `#include` path and call the function the file defines. [`Arrays/code_for_all_lexicographic_permutations.c`](Arrays/code_for_all_lexicographic_permutations.c) is the one file that is a whole program: `gcc -o perm Arrays/code_for_all_lexicographic_permutations.c && ./perm`.
 
-**Check that every file still compiles:** `bash scripts/check-all.sh` compiles all 68 files without running them (needs `gcc` and `g++`) and prints `compiled: 68, failed: 0`. This checks syntax and types, not correctness: the solutions were accepted by LeetCode when submitted.
+**Check that every file still compiles:** `bash scripts/check-all.sh` compiles all 68 files without running them (needs `gcc` and `g++`) and prints `compiled: 68, failed: 0`. This checks that the code compiles, not that it is correct.
